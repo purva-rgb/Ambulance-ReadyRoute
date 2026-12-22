@@ -1,4 +1,13 @@
-# Sanjeevani: golden-hour ambulance routing and hospital pre-alert (prototype)
+# Sanjeevani
+
+**The right hospital, ready when the ambulance arrives.** A prototype website for golden-hour ambulance routing and hospital pre-alerts in Mumbai.
+
+| | |
+|---|---|
+| ![Nearest hospital 45 minutes to treatment, chosen hospital 12 minutes](docs/images/why.jpg) | ![Control room map of Mumbai hospitals](docs/images/control-room.jpg) |
+| ![Hospital screen showing the patient's vitals before arrival](docs/images/hospital.jpg) | ![Heatmap of emergencies, using sample data](docs/images/heatmap.jpg) |
+
+*Screenshots use test and sample data.*
 
 Singularity 2.0 · PS-01 · Mumbai city pack. Design source of truth: [`docs/ReadyRoute_Architecture_FINAL.pdf`](docs/ReadyRoute_Architecture_FINAL.pdf).
 
@@ -32,8 +41,12 @@ It is a website with two modes:
 You need Docker Desktop (or Docker Engine with Compose v2). No network access is needed at runtime, because the city pack already contains the road graph and hospital data.
 
 ```powershell
+git clone https://github.com/purva-rgb/Ambulance-ReadyRoute.git
+cd Ambulance-ReadyRoute
 docker compose up --build
 ```
+
+Then open http://localhost:8080.
 
 | URL | What |
 |---|---|
@@ -249,13 +262,13 @@ Open **/live**, choose **Road conditions → Open demo**, then **Run demo scenar
 | Nearest hospital | 36.7 | 96.1 | 35.2 % | 40 |
 | Ask one-by-one | 30.2 | 72.8 | 10.2 % | 31 |
 | Alert all | 39.8 | 71.6 | 6.6 % | **19** |
-| **ReadyRoute** | **29.2** | **48.2** | 7.2 % | 24 |
+| **Sanjeevani** | **29.2** | **48.2** | 7.2 % | 24 |
 
-Compared with nearest-hospital routing, ReadyRoute cuts the median by 7.5 min and the P90 by 47.9 min.
+Compared with nearest-hospital routing, Sanjeevani cuts the median by 7.5 min and the P90 by 47.9 min.
 
 To be clear about the trade-offs:
 - **Alert-all** has fewer cath-lab collisions and a slightly lower redirect rate, because every hospital pre-clears. It pays for this in median time and in alert fatigue.
-- **ReadyRoute's** main gain is in the tail (P90).
+- **Sanjeevani's** main gain is in the tail (P90).
 
 These are simulated numbers that depend on the generated traffic and readiness models.
 
@@ -294,7 +307,7 @@ Incident IDs can be passed with or without the `#`.
 ## 6. Repository layout
 
 ```
-readyroute/
+./
   docker-compose.yml   README.md   infra/mosquitto.conf
   docs/ReadyRoute_Architecture_FINAL.pdf
   scripts/             build_city_pack.py · gen_traffic_profiles.py

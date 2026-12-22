@@ -8,7 +8,7 @@ __pycache__/
 .pytest_cache/
 
 # Map download cache, recreated by scripts/build_city_pack.py
-/readyroute/cache/
+/cache/
 
 # Passwords and keys
 .env
