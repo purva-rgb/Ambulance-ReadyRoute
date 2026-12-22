@@ -1,0 +1,13 @@
+# Major corridors: OSM road names matched (case-insensitive substring) to apply corridor-specific
+# peak congestion on top of road-class profiles. Factors are SIMULATED (modelled, not measured).
+corridors:
+  - {id: WEH, name: "Western Express Highway", match: ["western express highway"], peak_extra: 0.80}
+  - {id: EEH, name: "Eastern Express Highway", match: ["eastern express highway"], peak_extra: 0.80}
+  - {id: LBS, name: "LBS Marg", match: ["lal bahadur shastri", "lbs marg", "l.b.s"], peak_extra: 0.70}
+  - {id: JVLR, name: "Jogeshwari–Vikhroli Link Road", match: ["jogeshwari vikhroli link", "jvlr"], peak_extra: 0.75}
+  - {id: SCLR, name: "Santacruz–Chembur Link Road", match: ["santacruz chembur link", "sclr"], peak_extra: 0.80}
+  - {id: SION_PANVEL, name: "Sion–Panvel Highway", match: ["sion panvel", "sion - panvel", "sion-panvel"], peak_extra: 0.80}
+  - {id: SV_ROAD, name: "SV Road", match: ["swami vivekanand", "s.v. road", "sv road"], peak_extra: 0.70}
+  - {id: LINK_ROAD, name: "Link Road", match: ["link road"], peak_extra: 0.80}
+# peak_extra multiplies speed during weekday peak buckets (08:00–11:00, 17:30–21:00)
+peak_windows: [["08:00", "11:00"], ["17:30", "21:00"]]

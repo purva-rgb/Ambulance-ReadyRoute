@@ -1,0 +1,113 @@
+# ReadyRoute city pack: Mumbai. All city-specific data lives in this folder; the engine reads only this.
+name: Mumbai
+code: MUM
+timezone: Asia/Kolkata
+utc_offset: "+05:30"
+languages: [hi, mr, en]
+emergency_numbers: {ambulance: "108", police: "100", unified: "112"}
+bbox: [18.89, 72.775, 19.275, 72.985]   # south, west, north, east (Greater Mumbai)
+map_center: [19.075, 72.885]             # lat, lon
+map_zoom: 11.3
+seed: 7
+
+# Anchors make the build deterministic around the §11 demo area (Ghatkopar). The first anchors
+# become H01, H02, ... and are given a tier/extra capabilities. Everything here is SIMULATED.
+hospital_anchors:
+  - {role: demo_A_nearest, at: [19.0850, 72.9100], tier: tertiary}
+  - {role: demo_B_ready,   at: [19.1180, 72.9060], tier: tertiary}
+  - {role: demo_C_backup,  at: [19.0500, 72.9000], tier: tertiary}
+  - {role: second_cath,    at: [19.1720, 72.9560], tier: tertiary}
+
+fleet:
+  size: 15
+  gps_interval_s: 5          # sim seconds, on incident
+  idle_gps_interval_s: 30
+  cruise_speed_factor: 1.8   # ambulance vs general traffic (sirens, lane priority), on top of profiles
+
+simulation:
+  default_start: "2026-07-14T18:40:00"   # monsoon weekday evening (local time)
+  default_rain: true
+  emergencies_per_hour: 14
+  speeds: [1, 5, 20]
+
+# Ready-Check rings (minutes of P90 travel) and window (sim seconds)
+ready_check:
+  rings_min: [10, 20, 30]
+  window_s: 30
+  prealert_update_s: 60
+  eta_drift_reroute_min: 2
+
+matching:
+  r_penalty_base_min: 8           # re-handover + turnaround time when refused
+  resolve_interval_s: 30
+  switch_threshold_min: 4         # only move a committed ambulance if gain beats this
+  recommendation_budget_s: 3
+
+readiness:
+  tau_min: {gps: 20, crew: 45, feed: 60, static: null}
+  base_weight: {gps: 0.6, crew: 0.8, feed: 1.0, static: 0.3}
+  dwell_overloaded_min: 20
+  dwell_ready_min: 6
+  reliability_prior: {alpha: 12, beta: 1}   # optimistic prior; outcomes pull it down
+
+pii:
+  retention_after_close_min: 30   # sim minutes; auto-delete family contact after incident close
+
+locations:   # named points used by the demo and the crew-report intent parser
+  ghatkopar_incident: [19.0940, 72.9280]     # Ghatkopar East, by the Eastern Express Highway
+  ghatkopar_incident_2: [19.0790, 72.9150]
+
+# Display-name areas (approximate centroids). Hospitals get "Hospital NN · <nearest area>".
+areas:
+  Colaba: [18.9067, 72.8147]
+  Fort: [18.9345, 72.8356]
+  Marine Lines: [18.9440, 72.8230]
+  Girgaon: [18.9550, 72.8150]
+  Tardeo: [18.9690, 72.8120]
+  Byculla: [18.9790, 72.8330]
+  Parel: [19.0000, 72.8410]
+  Sewri: [19.0000, 72.8590]
+  Worli: [19.0110, 72.8180]
+  Dadar: [19.0190, 72.8430]
+  Mahim: [19.0410, 72.8400]
+  Sion: [19.0430, 72.8620]
+  Wadala: [19.0180, 72.8650]
+  Chembur: [19.0520, 72.9000]
+  Mankhurd: [19.0480, 72.9320]
+  Trombay: [19.0080, 72.9450]
+  Bandra: [19.0600, 72.8360]
+  Khar: [19.0710, 72.8370]
+  Santacruz: [19.0810, 72.8410]
+  Kalina: [19.0760, 72.8650]
+  Kurla: [19.0700, 72.8800]
+  Ghatkopar: [19.0860, 72.9080]
+  Vile Parle: [19.1000, 72.8450]
+  Andheri: [19.1190, 72.8470]
+  Andheri East: [19.1140, 72.8700]
+  Powai: [19.1180, 72.9060]
+  Vikhroli: [19.1080, 72.9270]
+  Kanjurmarg: [19.1300, 72.9330]
+  Bhandup: [19.1440, 72.9390]
+  Mulund: [19.1720, 72.9560]
+  Jogeshwari: [19.1360, 72.8490]
+  Goregaon: [19.1630, 72.8490]
+  Malad: [19.1860, 72.8480]
+  Kandivali: [19.2050, 72.8520]
+  Borivali: [19.2300, 72.8570]
+  Dahisar: [19.2500, 72.8590]
+  Versova: [19.1310, 72.8150]
+  Madh: [19.1450, 72.7980]
+  Thane Border: [19.2000, 72.9600]
+  Mira Road: [19.2810, 72.8710]
+
+routing:
+  # elevated roads are never closed by a flood polygon they pass over
+  flood_exclude_name_patterns: [flyover, bridge, skywalk, sea link, elevated]
+
+# Simulation sandbox scenario (M9). SIMULATED.
+sandbox:
+  start: "2026-07-14T06:00:00"
+  rain_hours: [16, 23]
+  flood_hours: [18, 21]
+  flood_hotspots: [hindmata, kurla, sion, lbs_ghatkopar_underpass]
+  description: "24 h monsoon Tuesday from 06:00; rain 16:00–23:00; floods (Hindmata, Kurla, Sion, LBS underpass) 18:00–21:00"

@@ -1,0 +1,17 @@
+# Integration partners (all MOCK in the prototype; no real endpoints are called).
+partners:
+  "108":
+    name: "108 Emergency (CAD) — MOCK"
+    auth: hmac-sha256
+    secret_env: PARTNER_108_SECRET
+    mapping: canonical_v1
+  private_op_1:
+    name: "Private operator CAD — MOCK"
+    auth: hmac-sha256
+    secret_env: PARTNER_PRIVATE1_SECRET
+    mapping: canonical_v1
+traffic_police:
+  name: "Mumbai Traffic Police control room — MOCK"
+  endpoint: "mock://mtp/green-corridor"
+  rate_limit_per_hour: 30
+  eligible_priorities: [P1]

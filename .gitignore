@@ -1,0 +1,18 @@
+# Installed packages and build output
+node_modules/
+.venv/
+dist/
+*.tsbuildinfo
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Map download cache, recreated by scripts/build_city_pack.py
+/readyroute/cache/
+
+# Passwords and keys
+.env
+
+# Local settings and media
+.claude/
+*.mp4

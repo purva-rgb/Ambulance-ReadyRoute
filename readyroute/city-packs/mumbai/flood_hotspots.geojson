@@ -1,0 +1,381 @@
+{
+ "type": "FeatureCollection",
+ "name": "flood_hotspots",
+ "note": "Approximate polygons (SIMULATED extents). mode=close removes edges; mode=penalise multiplies travel time by penalty_factor.",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.845282,
+       19.007694
+      ],
+      [
+       72.843945,
+       19.008958
+      ],
+      [
+       72.842055,
+       19.008958
+      ],
+      [
+       72.840718,
+       19.007694
+      ],
+      [
+       72.840718,
+       19.005906
+      ],
+      [
+       72.842055,
+       19.004642
+      ],
+      [
+       72.843945,
+       19.004642
+      ],
+      [
+       72.845282,
+       19.005906
+      ],
+      [
+       72.845282,
+       19.007694
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "hindmata",
+    "name": "Hindmata (Dadar East)",
+    "mode": "close",
+    "penalty_factor": 4.0,
+    "default_active": false,
+    "trigger": [
+     "IMD/BMC rain alert",
+     "crew report"
+    ],
+    "simulated": true,
+    "aliases": [
+     "hindmata",
+     "hindmata"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.843732,
+       19.079456
+      ],
+      [
+       72.8426,
+       19.080526
+      ],
+      [
+       72.841,
+       19.080526
+      ],
+      [
+       72.839868,
+       19.079456
+      ],
+      [
+       72.839868,
+       19.077944
+      ],
+      [
+       72.841,
+       19.076874
+      ],
+      [
+       72.8426,
+       19.076874
+      ],
+      [
+       72.843732,
+       19.077944
+      ],
+      [
+       72.843732,
+       19.079456
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "milan_subway",
+    "name": "Milan Subway (Santacruz)",
+    "mode": "close",
+    "penalty_factor": 4.0,
+    "default_active": false,
+    "trigger": [
+     "IMD/BMC rain alert",
+     "crew report"
+    ],
+    "simulated": true,
+    "aliases": [
+     "milan subway",
+     "milan subway"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.848357,
+       19.119288
+      ],
+      [
+       72.847328,
+       19.12026
+      ],
+      [
+       72.845872,
+       19.12026
+      ],
+      [
+       72.844843,
+       19.119288
+      ],
+      [
+       72.844843,
+       19.117912
+      ],
+      [
+       72.845872,
+       19.11694
+      ],
+      [
+       72.847328,
+       19.11694
+      ],
+      [
+       72.848357,
+       19.117912
+      ],
+      [
+       72.848357,
+       19.119288
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "andheri_subway",
+    "name": "Andheri Subway",
+    "mode": "close",
+    "penalty_factor": 4.0,
+    "default_active": false,
+    "trigger": [
+     "IMD/BMC rain alert",
+     "crew report"
+    ],
+    "simulated": true,
+    "aliases": [
+     "andheri subway",
+     "andheri subway"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.882959,
+       19.075463
+      ],
+      [
+       72.881518,
+       19.076824
+      ],
+      [
+       72.879482,
+       19.076824
+      ],
+      [
+       72.878041,
+       19.075463
+      ],
+      [
+       72.878041,
+       19.073537
+      ],
+      [
+       72.879482,
+       19.072176
+      ],
+      [
+       72.881518,
+       19.072176
+      ],
+      [
+       72.882959,
+       19.073537
+      ],
+      [
+       72.882959,
+       19.075463
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "kurla",
+    "name": "Kurla (LBS Marg, Bail Bazar)",
+    "mode": "close",
+    "penalty_factor": 4.0,
+    "default_active": false,
+    "trigger": [
+     "IMD/BMC rain alert",
+     "crew report"
+    ],
+    "simulated": true,
+    "aliases": [
+     "kurla",
+     "kurla"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.859783,
+       19.031894
+      ],
+      [
+       72.858445,
+       19.033158
+      ],
+      [
+       72.856555,
+       19.033158
+      ],
+      [
+       72.855217,
+       19.031894
+      ],
+      [
+       72.855217,
+       19.030106
+      ],
+      [
+       72.856555,
+       19.028842
+      ],
+      [
+       72.858445,
+       19.028842
+      ],
+      [
+       72.859783,
+       19.030106
+      ],
+      [
+       72.859783,
+       19.031894
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "sion",
+    "name": "Sion (Gandhi Market / King's Circle)",
+    "mode": "close",
+    "penalty_factor": 4.0,
+    "default_active": false,
+    "trigger": [
+     "IMD/BMC rain alert",
+     "crew report"
+    ],
+    "simulated": true,
+    "aliases": [
+     "sion",
+     "sion"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.923127,
+       19.086206
+      ],
+      [
+       72.922818,
+       19.086498
+      ],
+      [
+       72.922382,
+       19.086498
+      ],
+      [
+       72.922073,
+       19.086206
+      ],
+      [
+       72.922073,
+       19.085794
+      ],
+      [
+       72.922382,
+       19.085502
+      ],
+      [
+       72.922818,
+       19.085502
+      ],
+      [
+       72.923127,
+       19.085794
+      ],
+      [
+       72.923127,
+       19.086206
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "lbs_ghatkopar_underpass",
+    "name": "LBS Marg underpass (Ghatkopar)",
+    "mode": "close",
+    "penalty_factor": 4.0,
+    "default_active": false,
+    "trigger": [
+     "IMD/BMC rain alert",
+     "crew report"
+    ],
+    "simulated": true,
+    "aliases": [
+     "lbs marg underpass",
+     "lbs underpass",
+     "ghatkopar underpass",
+     "lbs marg"
+    ]
+   }
+  }
+ ]
+}

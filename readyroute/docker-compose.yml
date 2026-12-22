@@ -1,0 +1,65 @@
+# Sanjeevani (ReadyRoute) prototype. Live mode by default; APP_MODE=demo starts the simulated city.
+#   docker compose up --build            -> http://localhost:8080  (API docs: http://localhost:8000/docs)
+#   docker compose --profile mqtt up     -> also starts Mosquitto (set MQTT_URL=mqtt://mosquitto:1883)
+#   docker compose run --rm backend pytest
+name: readyroute
+
+services:
+  db:
+    restart: unless-stopped
+    image: postgis/postgis:16-3.4
+    environment:
+      POSTGRES_USER: readyroute
+      POSTGRES_PASSWORD: readyroute
+      POSTGRES_DB: readyroute
+    volumes: [dbdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U readyroute -d readyroute"]
+      interval: 5s
+      timeout: 3s
+      retries: 30
+
+  redis:
+    restart: unless-stopped
+    image: redis:7-alpine
+    command: ["redis-server", "--appendonly", "yes"]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 30
+
+  backend:
+    restart: unless-stopped
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    environment:
+      DATABASE_URL: postgresql://readyroute:readyroute@db:5432/readyroute
+      REDIS_URL: redis://redis:6379/0
+      CITY_PACK: /srv/city-packs/mumbai
+      VAULT_KEY: ${VAULT_KEY:-dev-only-vault-key-change-me}
+      APP_MODE: ${APP_MODE:-live}
+      MQTT_URL: ${MQTT_URL:-}
+      PARTNER_108_SECRET: ${PARTNER_108_SECRET:-}
+    depends_on:
+      db: {condition: service_healthy}
+      redis: {condition: service_healthy}
+    ports: ["127.0.0.1:8000:8000"]      # API docs on this computer only; people use the site on :8080
+
+  web:
+    restart: unless-stopped
+    build:
+      context: frontend
+    depends_on:
+      backend: {condition: service_healthy}
+    ports: ["8080:80"]
+
+  mosquitto:
+    image: eclipse-mosquitto:2
+    profiles: [mqtt]
+    volumes: ["./infra/mosquitto.conf:/mosquitto/config/mosquitto.conf:ro"]
+    ports: ["1883:1883"]
+
+volumes:
+  dbdata:

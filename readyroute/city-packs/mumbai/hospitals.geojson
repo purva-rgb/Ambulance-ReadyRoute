@@ -1,0 +1,2000 @@
+{
+ "type": "FeatureCollection",
+ "name": "hospitals",
+ "note": "Real OSM locations; names neutralised; capabilities/capacity SIMULATED.",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.91006,
+     19.085204
+    ]
+   },
+   "properties": {
+    "id": "H01",
+    "display_name": "Hospital 01 · Ghatkopar",
+    "area": "Ghatkopar",
+    "osm_ref": "node/7050614446",
+    "location_source": "OpenStreetMap (real location)",
+    "er_bay_geofence": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        72.909727,
+        19.084889
+       ],
+       [
+        72.910392,
+        19.084889
+       ],
+       [
+        72.910392,
+        19.085518
+       ],
+       [
+        72.909727,
+        19.085518
+       ],
+       [
+        72.909727,
+        19.084889
+       ]
+      ]
+     ]
+    },
+    "tier": "tertiary",
+    "capabilities": [
+     "blood_bank",
+     "cath_lab_24x7",
+     "ct",
+     "icu",
+     "nicu",
+     "obstetric_ot",
+     "ot",
+     "stroke_unit",
+     "trauma_centre",
+     "ventilators"
+    ],
+    "specialists": [
+     "interventional_cardiology",
+     "neurology",
+     "obstetrics",
+     "trauma_surgery"
+    ],
+    "capacity": {
+     "icu_beds": 24,
+     "ventilators": 8,
+     "er_bays": 8,
+     "cath_labs": 1,
+     "ct_scanners": 1,
+     "ots": 1
+    },
+    "base_service_min": {
+     "er_handover": 9,
+     "cath_case": 48
+    },
+    "simulated": true,
+    "simulated_fields": [
+     "display_name",
+     "tier",
+     "capabilities",
+     "specialists",
+     "capacity",
+     "base_service_min",
+     "er_bay_geofence"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.916043,
+     19.124526
+    ]
+   },
+   "properties": {
+    "id": "H02",
+    "display_name": "Hospital 02 · Powai",
+    "area": "Powai",
+    "osm_ref": "node/11617868277",
+    "location_source": "OpenStreetMap (real location)",
+    "er_bay_geofence": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        72.91571,
+        19.124212
+       ],
+       [
+        72.916375,
+        19.124212
+       ],
+       [
+        72.916375,
+        19.124841
+       ],
+       [
+        72.91571,
+        19.124841
+       ],
+       [
+        72.91571,
+        19.124212
+       ]
+      ]
+     ]
+    },
+    "tier": "tertiary",
+    "capabilities": [
+     "blood_bank",
+     "cath_lab_24x7",
+     "ct",
+     "icu",
+     "nicu",
+     "obstetric_ot",
+     "ot",
+     "stroke_unit",
+     "trauma_centre",
+     "ventilators"
+    ],
+    "specialists": [
+     "interventional_cardiology",
+     "neurology",
+     "obstetrics",
+     "trauma_surgery"
+    ],
+    "capacity": {
+     "icu_beds": 25,
+     "ventilators": 6,
+     "er_bays": 6,
+     "cath_labs": 1,
+     "ct_scanners": 1,
+     "ots": 1
+    },
+    "base_service_min": {
+     "er_handover": 8,
+     "cath_case": 58
+    },
+    "simulated": true,
+    "simulated_fields": [
+     "display_name",
+     "tier",
+     "capabilities",
+     "specialists",
+     "capacity",
+     "base_service_min",
+     "er_bay_geofence"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.901816,
+     19.051268
+    ]
+   },
+   "properties": {
+    "id": "H03",
+    "display_name": "Hospital 03 · Chembur",
+    "area": "Chembur",
+    "osm_ref": "node/7054759108",
+    "location_source": "OpenStreetMap (real location)",
+    "er_bay_geofence": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        72.901483,
+        19.050954
+       ],
+       [
+        72.902149,
+        19.050954
+       ],
+       [
+        72.902149,
+        19.051583
+       ],
+       [
+        72.901483,
+        19.051583
+       ],
+       [
+        72.901483,
+        19.050954
+       ]
+      ]
+     ]
+    },
+    "tier": "tertiary",
+    "capabilities": [
+     "blood_bank",
+     "cath_lab_24x7",
+     "ct",
+     "icu",
+     "nicu",
+     "obstetric_ot",
+     "ot",
+     "stroke_unit",
+     "trauma_centre",
+     "ventilators"
+    ],
+    "specialists": [
+     "interventional_cardiology",
+     "neurology",
+     "obstetrics",
+     "trauma_surgery"
+    ],
+    "capacity": {
+     "icu_beds": 16,
+     "ventilators": 9,
+     "er_bays": 5,
+     "cath_labs": 2,
+     "ct_scanners": 1,
+     "ots": 1
+    },
+    "base_service_min": {
+     "er_handover": 9,
+     "cath_case": 48
+    },
+    "simulated": true,
+    "simulated_fields": [
+     "display_name",
+     "tier",
+     "capabilities",
+     "specialists",
+     "capacity",
+     "base_service_min",
+     "er_bay_geofence"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.955354,
+     19.1734
+    ]
+   },
+   "properties": {
+    "id": "H04",
+    "display_name": "Hospital 04 · Mulund",
+    "area": "Mulund",
+    "osm_ref": "node/7042873521",
+    "location_source": "OpenStreetMap (real location)",
+    "er_bay_geofence": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        72.955021,
+        19.173086
+       ],
+       [
+        72.955686,
+        19.173086
+       ],
+       [
+        72.955686,
+        19.173715
+       ],
+       [
+        72.955021,
+        19.173715
+       ],
+       [
+        72.955021,
+        19.173086
+       ]
+      ]
+     ]
+    },
+    "tier": "tertiary",
+    "capabilities": [
+     "blood_bank",
+     "cath_lab_24x7",
+     "ct",
+     "icu",
+     "nicu",
+     "obstetric_ot",
+     "ot",
+     "stroke_unit",
+     "trauma_centre",
+     "ventilators"
+    ],
+    "specialists": [
+     "interventional_cardiology",
+     "neurology",
+     "obstetrics",
+     "trauma_surgery"
+    ],
+    "capacity": {
+     "icu_beds": 21,
+     "ventilators": 6,
+     "er_bays": 8,
+     "cath_labs": 1,
+     "ct_scanners": 1,
+     "ots": 1
+    },
+    "base_service_min": {
+     "er_handover": 5,
+     "cath_case": 62
+    },
+    "simulated": true,
+    "simulated_fields": [
+     "display_name",
+     "tier",
+     "capabilities",
+     "specialists",
+     "capacity",
+     "base_service_min",
+     "er_bay_geofence"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.813903,
+     18.899433
+    ]
+   },
+   "properties": {
+    "id": "H05",
+    "display_name": "Hospital 05 · Colaba",
+    "area": "Colaba",
+    "osm_ref": "way/820951209",
+    "location_source": "OpenStreetMap (real location)",
+    "er_bay_geofence": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        72.813571,
+        18.899119
+       ],
+       [
+        72.814235,
+        18.899119
+       ],
+       [
+        72.814235,
+        18.899748
+       ],
+       [
+        72.813571,
+        18.899748
+       ],
+       [
+        72.813571,
+        18.899119
+       ]
+      ]
+     ]
+    },
+    "tier": "basic",
+    "capabilities": [
+     "icu",
+     "ot",
+     "ventilators"
+    ],
+    "specialists": [],
+    "capacity": {
+     "icu_beds": 4,
+     "ventilators": 2,
+     "er_bays": 2,
+     "cath_labs": 0,
+     "ct_scanners": 0,
+     "ots": 3
+    },
+    "base_service_min": {
+     "er_handover": 5,
+     "cath_case": 63
+    },
+    "simulated": true,
+    "simulated_fields": [
+     "display_name",
+     "tier",
+     "capabilities",
+     "specialists",
+     "capacity",
+     "base_service_min",
+     "er_bay_geofence"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.850313,
+     19.248644
+    ]
+   },
+   "properties": {
+    "id": "H06",
+    "display_name": "Hospital 06 · Dahisar",
+    "area": "Dahisar",
+    "osm_ref": "way/353382920",
+    "location_source": "OpenStreetMap (real location)",
+    "er_bay_geofence": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        72.84998,
+        19.24833
+       ],
+       [
+        72.850647,
+        19.24833
+       ],
+       [
+        72.850647,
+        19.248959
+       ],
+       [
+        72.84998,
+        19.248959
+       ],
+       [
+        72.84998,
+        19.24833
+       ]
+      ]
+     ]
+    },
+    "tier": "tertiary",
+    "capabilities": [
+     "blood_bank",
+     "cath_lab_24x7",
+     "ct",
+     "icu",
+     "nicu",
+     "obstetric_ot",
+     "ot",
+     "stroke_unit",
+     "trauma_centre",
+     "ventilators"
+    ],
+    "specialists": [
+     "interventional_cardiology",
+     "neurology",
+     "obstetrics",
+     "trauma_surgery"
+    ],
+    "capacity": {
+     "icu_beds": 19,
+     "ventilators": 7,
+     "er_bays": 6,
+     "cath_labs": 2,
+     "ct_scanners": 1,
+     "ots": 1
+    },
+    "base_service_min": {
+     "er_handover": 9,
+     "cath_case": 67
+    },
+    "simulated": true,
+    "simulated_fields": [
+     "display_name",
+     "tier",
+     "capabilities",
+     "specialists",
+     "capacity",
+     "base_service_min",
+     "er_bay_geofence"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.962949,
+     19.27174
+    ]
+   },
+   "properties": {
+    "id": "H07",
+    "display_name": "Hospital 07 · Thane Border",
+    "area": "Thane Border",
+    "osm_ref": "way/957214449",
+    "location_source": "OpenStreetMap (real location)",
+    "er_bay_geofence": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        72.962616,
+        19.271426
+       ],
+       [
+        72.963282,
+        19.271426
+       ],
+       [
+        72.963282,
+        19.272055
+       ],
+       [
+        72.962616,
+        19.272055
+       ],
+       [
+        72.962616,
+        19.271426
+       ]
+      ]
+     ]
+    },
+    "tier": "tertiary",
+    "capabilities": [
+     "blood_bank",
+     "cath_lab_24x7",
+     "ct",
+     "icu",
+     "nicu",
+     "obstetric_ot",
+     "ot",
+     "stroke_unit",
+     "trauma_centre",
+     "ventilators"
+    ],
+    "specialists": [
+     "interventional_cardiology",
+     "neurology",
+     "obstetrics",
+     "trauma_surgery"
+    ],
+    "capacity": {
+     "icu_beds": 15,
+     "ventilators": 9,
+     "er_bays": 8,
+     "cath_labs": 2,
+     "ct_scanners": 1,
+     "ots": 2
+    },
+    "base_service_min": {
+     "er_handover": 8,
+     "cath_case": 63
+    },
+    "simulated": true,
+    "simulated_fields": [
+     "display_name",
+     "tier",
+     "capabilities",
+     "specialists",
+     "capacity",
+     "base_service_min",
+     "er_bay_geofence"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.975395,
+     18.901209
+    ]
+   },
+   "properties": {
+    "id": "H08",
+    "display_name": "Hospital 08 · Trombay",
+    "area": "Trombay",
+    "osm_ref": "node/7656617455",
+    "location_source": "OpenStreetMap (real location)",
+    "er_bay_geofence": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        72.975063,
+        18.900895
+       ],
+       [
+        72.975727,
+        18.900895
+       ],
+       [
+        72.975727,
+        18.901523
+       ],
+       [
+        72.975063,
+        18.901523
+       ],
+       [
+        72.975063,
+        18.900895
+       ]
+      ]
+     ]
+    },
+    "tier": "basic",
+    "capabilities": [
+     "icu",
+     "ot",
+     "ventilators"
+    ],
+    "specialists": [],
+    "capacity": {
+     "icu_beds": 4,
+     "ventilators": 2,
+     "er_bays": 2,
+     "cath_labs": 0,
+     "ct_scanners": 0,
+     "ots": 1
+    },
+    "base_service_min": {
+     "er_handover": 10,
+     "cath_case": 69
+    },
+    "simulated": true,
+    "simulated_fields": [
+     "display_name",
+     "tier",
+     "capabilities",
+     "specialists",
+     "capacity",
+     "base_service_min",
+     "er_bay_geofence"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.824474,
+     19.131214
+    ]
+   },
+   "properties": {
+    "id": "H09",
+    "display_name": "Hospital 09 · Versova",
+    "area": "Versova",
+    "osm_ref": "way/150491113",
+    "location_source": "OpenStreetMap (real location)",
+    "er_bay_geofence": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        72.824141,
+        19.130899
+       ],
+       [
+        72.824807,
+        19.130899
+       ],
+       [
+        72.824807,
+        19.131528
+       ],
+       [
+        72.824141,
+        19.131528
+       ],
+       [
+        72.824141,
+        19.130899
+       ]
+      ]
+     ]
+    },
+    "tier": "tertiary",
+    "capabilities": [
+     "blood_bank",
+     "cath_lab_24x7",
+     "ct",
+     "icu",
+     "nicu",
+     "obstetric_ot",
+     "ot",
+     "stroke_unit",
+     "trauma_centre",
+     "ventilators"
+    ],
+    "specialists": [
+     "interventional_cardiology",
+     "neurology",
+     "obstetrics",
+     "trauma_surgery"
+    ],
+    "capacity": {
+     "icu_beds": 23,
+     "ventilators": 14,
+     "er_bays": 8,
+     "cath_labs": 2,
+     "ct_scanners": 1,
+     "ots": 3
+    },
+    "base_service_min": {
+     "er_handover": 8,
+     "cath_case": 54
+    },
+    "simulated": true,
+    "simulated_fields": [
+     "display_name",
+     "tier",
+     "capabilities",
+     "specialists",
+     "capacity",
+     "base_service_min",
+     "er_bay_geofence"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.83557,
+     18.974627
+    ]
+   },
+   "properties": {
+    "id": "H10",
+    "display_name": "Hospital 10 · Byculla",
+    "area": "Byculla",
+    "osm_ref": "way/1289053364",
+    "location_source": "OpenStreetMap (real location)",
+    "er_bay_geofence": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        72.835237,
+        18.974313
+       ],
+       [
+        72.835902,
+        18.974313
+       ],
+       [
+        72.835902,
+        18.974942
+       ],
+       [
+        72.835237,
+        18.974942
+       ],
+       [
+        72.835237,
+        18.974313
+       ]
+      ]
+     ]
+    },
+    "tier": "secondary",
+    "capabilities": [
+     "blood_bank",
+     "cath_lab_24x7",
+     "ct",
+     "icu",
+     "nicu",
+     "obstetric_ot",
+     "ot",
+     "trauma_centre",
+     "ventilators"
+    ],
+    "specialists": [
+     "interventional_cardiology",
+     "obstetrics",
+     "trauma_surgery"
+    ],
+    "capacity": {
+     "icu_beds": 11,
+     "ventilators": 4,
+     "er_bays": 4,
+     "cath_labs": 1,
+     "ct_scanners": 1,
+     "ots": 1
+    },
+    "base_service_min": {
+     "er_handover": 10,
+     "cath_case": 47
+    },
+    "simulated": true,
+    "simulated_fields": [
+     "display_name",
+     "tier",
+     "capabilities",
+     "specialists",
+     "capacity",
+     "base_service_min",
+     "er_bay_geofence"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.829167,
+     19.050975
+    ]
+   },
+   "properties": {
+    "id": "H11",
+    "display_name": "Hospital 11 · Bandra",
+    "area": "Bandra",
+    "osm_ref": "way/31144296",
+    "location_source": "OpenStreetMap (real location)",
+    "er_bay_geofence": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        72.828834,
+        19.050661
+       ],
+       [
+        72.829499,
+        19.050661
+       ],
+       [
+        72.829499,
+        19.05129
+       ],
+       [
+        72.828834,
+        19.05129
+       ],
+       [
+        72.828834,
+        19.050661
+       ]
+      ]
+     ]
+    },
+    "tier": "basic",
+    "capabilities": [
+     "icu",
+     "ot",
+     "ventilators"
+    ],
+    "specialists": [],
+    "capacity": {
+     "icu_beds": 6,
+     "ventilators": 2,
+     "er_bays": 3,
+     "cath_labs": 0,
+     "ct_scanners": 0,
+     "ots": 3
+    },
+    "base_service_min": {
+     "er_handover": 7,
+     "cath_case": 64
+    },
+    "simulated": true,
+    "simulated_fields": [
+     "display_name",
+     "tier",
+     "capabilities",
+     "specialists",
+     "capacity",
+     "base_service_min",
+     "er_bay_geofence"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.873942,
+     19.172567
+    ]
+   },
+   "properties": {
+    "id": "H12",
+    "display_name": "Hospital 12 · Goregaon",
+    "area": "Goregaon",
+    "osm_ref": "way/354802397",
+    "location_source": "OpenStreetMap (real location)",
+    "er_bay_geofence": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        72.87361,
+        19.172253
+       ],
+       [
+        72.874275,
+        19.172253
+       ],
+       [
+        72.874275,
+        19.172882
+       ],
+       [
+        72.87361,
+        19.172882
+       ],
+       [
+        72.87361,
+        19.172253
+       ]
+      ]
+     ]
+    },
+    "tier": "secondary",
+    "capabilities": [
+     "blood_bank",
+     "ct",
+     "icu",
+     "nicu",
+     "obstetric_ot",
+     "ot",
+     "stroke_unit",
+     "trauma_centre",
+     "ventilators"
+    ],
+    "specialists": [
+     "neurology",
+     "obstetrics",
+     "trauma_surgery"
+    ],
+    "capacity": {
+     "icu_beds": 10,
+     "ventilators": 6,
+     "er_bays": 5,
+     "cath_labs": 0,
+     "ct_scanners": 1,
+     "ots": 3
+    },
+    "base_service_min": {
+     "er_handover": 5,
+     "cath_case": 46
+    },
+    "simulated": true,
+    "simulated_fields": [
+     "display_name",
+     "tier",
+     "capabilities",
+     "specialists",
+     "capacity",
+     "base_service_min",
+     "er_bay_geofence"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.961906,
+     19.219925
+    ]
+   },
+   "properties": {
+    "id": "H13",
+    "display_name": "Hospital 13 · Thane Border",
+    "area": "Thane Border",
+    "osm_ref": "way/921285425",
+    "location_source": "OpenStreetMap (real location)",
+    "er_bay_geofence": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        72.961574,
+        19.21961
+       ],
+       [
+        72.962239,
+        19.21961
+       ],
+       [
+        72.962239,
+        19.220239
+       ],
+       [
+        72.961574,
+        19.220239
+       ],
+       [
+        72.961574,
+        19.21961
+       ]
+      ]
+     ]
+    },
+    "tier": "secondary",
+    "capabilities": [
+     "blood_bank",
+     "cath_lab_24x7",
+     "ct",
+     "icu",
+     "nicu",
+     "obstetric_ot",
+     "ot",
+     "ventilators"
+    ],
+    "specialists": [
+     "interventional_cardiology",
+     "obstetrics"
+    ],
+    "capacity": {
+     "icu_beds": 13,
+     "ventilators": 5,
+     "er_bays": 5,
+     "cath_labs": 1,
+     "ct_scanners": 1,
+     "ots": 3
+    },
+    "base_service_min": {
+     "er_handover": 7,
+     "cath_case": 45
+    },
+    "simulated": true,
+    "simulated_fields": [
+     "display_name",
+     "tier",
+     "capabilities",
+     "specialists",
+     "capacity",
+     "base_service_min",
+     "er_bay_geofence"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.819154,
+     19.185437
+    ]
+   },
+   "properties": {
+    "id": "H14",
+    "display_name": "Hospital 14 · Malad",
+    "area": "Malad",
+    "osm_ref": "way/1349894554",
+    "location_source": "OpenStreetMap (real location)",
+    "er_bay_geofence": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        72.818821,
+        19.185122
+       ],
+       [
+        72.819487,
+        19.185122
+       ],
+       [
+        72.819487,
+        19.185751
+       ],
+       [
+        72.818821,
+        19.185751
+       ],
+       [
+        72.818821,
+        19.185122
+       ]
+      ]
+     ]
+    },
+    "tier": "basic",
+    "capabilities": [
+     "icu",
+     "ot",
+     "ventilators"
+    ],
+    "specialists": [],
+    "capacity": {
+     "icu_beds": 4,
+     "ventilators": 1,
+     "er_bays": 2,
+     "cath_labs": 0,
+     "ct_scanners": 0,
+     "ots": 2
+    },
+    "base_service_min": {
+     "er_handover": 5,
+     "cath_case": 51
+    },
+    "simulated": true,
+    "simulated_fields": [
+     "display_name",
+     "tier",
+     "capabilities",
+     "specialists",
+     "capacity",
+     "base_service_min",
+     "er_bay_geofence"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.861474,
+     19.012957
+    ]
+   },
+   "properties": {
+    "id": "H15",
+    "display_name": "Hospital 15 · Wadala",
+    "area": "Wadala",
+    "osm_ref": "way/152244251",
+    "location_source": "OpenStreetMap (real location)",
+    "er_bay_geofence": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        72.861141,
+        19.012642
+       ],
+       [
+        72.861806,
+        19.012642
+       ],
+       [
+        72.861806,
+        19.013271
+       ],
+       [
+        72.861141,
+        19.013271
+       ],
+       [
+        72.861141,
+        19.012642
+       ]
+      ]
+     ]
+    },
+    "tier": "basic",
+    "capabilities": [
+     "icu",
+     "ot",
+     "ventilators"
+    ],
+    "specialists": [],
+    "capacity": {
+     "icu_beds": 3,
+     "ventilators": 3,
+     "er_bays": 2,
+     "cath_labs": 0,
+     "ct_scanners": 0,
+     "ots": 2
+    },
+    "base_service_min": {
+     "er_handover": 8,
+     "cath_case": 74
+    },
+    "simulated": true,
+    "simulated_fields": [
+     "display_name",
+     "tier",
+     "capabilities",
+     "specialists",
+     "capacity",
+     "base_service_min",
+     "er_bay_geofence"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.864216,
+     19.110093
+    ]
+   },
+   "properties": {
+    "id": "H16",
+    "display_name": "Hospital 16 · Andheri East",
+    "area": "Andheri East",
+    "osm_ref": "node/13088720350",
+    "location_source": "OpenStreetMap (real location)",
+    "er_bay_geofence": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        72.863884,
+        19.109779
+       ],
+       [
+        72.864549,
+        19.109779
+       ],
+       [
+        72.864549,
+        19.110408
+       ],
+       [
+        72.863884,
+        19.110408
+       ],
+       [
+        72.863884,
+        19.109779
+       ]
+      ]
+     ]
+    },
+    "tier": "basic",
+    "capabilities": [
+     "icu",
+     "ot",
+     "ventilators"
+    ],
+    "specialists": [],
+    "capacity": {
+     "icu_beds": 2,
+     "ventilators": 1,
+     "er_bays": 3,
+     "cath_labs": 0,
+     "ct_scanners": 0,
+     "ots": 2
+    },
+    "base_service_min": {
+     "er_handover": 9,
+     "cath_case": 53
+    },
+    "simulated": true,
+    "simulated_fields": [
+     "display_name",
+     "tier",
+     "capabilities",
+     "specialists",
+     "capacity",
+     "base_service_min",
+     "er_bay_geofence"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.832108,
+     18.942364
+    ]
+   },
+   "properties": {
+    "id": "H17",
+    "display_name": "Hospital 17 · Fort",
+    "area": "Fort",
+    "osm_ref": "way/207376648",
+    "location_source": "OpenStreetMap (real location)",
+    "er_bay_geofence": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        72.831776,
+        18.94205
+       ],
+       [
+        72.832441,
+        18.94205
+       ],
+       [
+        72.832441,
+        18.942679
+       ],
+       [
+        72.831776,
+        18.942679
+       ],
+       [
+        72.831776,
+        18.94205
+       ]
+      ]
+     ]
+    },
+    "tier": "basic",
+    "capabilities": [
+     "icu",
+     "ot",
+     "ventilators"
+    ],
+    "specialists": [],
+    "capacity": {
+     "icu_beds": 5,
+     "ventilators": 3,
+     "er_bays": 3,
+     "cath_labs": 0,
+     "ct_scanners": 0,
+     "ots": 3
+    },
+    "base_service_min": {
+     "er_handover": 8,
+     "cath_case": 56
+    },
+    "simulated": true,
+    "simulated_fields": [
+     "display_name",
+     "tier",
+     "capabilities",
+     "specialists",
+     "capacity",
+     "base_service_min",
+     "er_bay_geofence"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.851597,
+     19.208659
+    ]
+   },
+   "properties": {
+    "id": "H18",
+    "display_name": "Hospital 18 · Kandivali",
+    "area": "Kandivali",
+    "osm_ref": "way/1170399169",
+    "location_source": "OpenStreetMap (real location)",
+    "er_bay_geofence": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        72.851264,
+        19.208345
+       ],
+       [
+        72.85193,
+        19.208345
+       ],
+       [
+        72.85193,
+        19.208974
+       ],
+       [
+        72.851264,
+        19.208974
+       ],
+       [
+        72.851264,
+        19.208345
+       ]
+      ]
+     ]
+    },
+    "tier": "secondary",
+    "capabilities": [
+     "blood_bank",
+     "ct",
+     "icu",
+     "nicu",
+     "obstetric_ot",
+     "ot",
+     "stroke_unit",
+     "trauma_centre",
+     "ventilators"
+    ],
+    "specialists": [
+     "neurology",
+     "obstetrics",
+     "trauma_surgery"
+    ],
+    "capacity": {
+     "icu_beds": 8,
+     "ventilators": 4,
+     "er_bays": 5,
+     "cath_labs": 0,
+     "ct_scanners": 1,
+     "ots": 1
+    },
+    "base_service_min": {
+     "er_handover": 5,
+     "cath_case": 60
+    },
+    "simulated": true,
+    "simulated_fields": [
+     "display_name",
+     "tier",
+     "capabilities",
+     "specialists",
+     "capacity",
+     "base_service_min",
+     "er_bay_geofence"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.804314,
+     18.972595
+    ]
+   },
+   "properties": {
+    "id": "H19",
+    "display_name": "Hospital 19 · Tardeo",
+    "area": "Tardeo",
+    "osm_ref": "way/39223162",
+    "location_source": "OpenStreetMap (real location)",
+    "er_bay_geofence": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        72.803982,
+        18.97228
+       ],
+       [
+        72.804647,
+        18.97228
+       ],
+       [
+        72.804647,
+        18.972909
+       ],
+       [
+        72.803982,
+        18.972909
+       ],
+       [
+        72.803982,
+        18.97228
+       ]
+      ]
+     ]
+    },
+    "tier": "basic",
+    "capabilities": [
+     "icu",
+     "ot",
+     "ventilators"
+    ],
+    "specialists": [],
+    "capacity": {
+     "icu_beds": 3,
+     "ventilators": 2,
+     "er_bays": 3,
+     "cath_labs": 0,
+     "ct_scanners": 0,
+     "ots": 1
+    },
+    "base_service_min": {
+     "er_handover": 6,
+     "cath_case": 58
+    },
+    "simulated": true,
+    "simulated_fields": [
+     "display_name",
+     "tier",
+     "capabilities",
+     "specialists",
+     "capacity",
+     "base_service_min",
+     "er_bay_geofence"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.94881,
+     19.039162
+    ]
+   },
+   "properties": {
+    "id": "H20",
+    "display_name": "Hospital 20 · Mankhurd",
+    "area": "Mankhurd",
+    "osm_ref": "node/3958000626",
+    "location_source": "OpenStreetMap (real location)",
+    "er_bay_geofence": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        72.948477,
+        19.038847
+       ],
+       [
+        72.949143,
+        19.038847
+       ],
+       [
+        72.949143,
+        19.039476
+       ],
+       [
+        72.948477,
+        19.039476
+       ],
+       [
+        72.948477,
+        19.038847
+       ]
+      ]
+     ]
+    },
+    "tier": "secondary",
+    "capabilities": [
+     "blood_bank",
+     "ct",
+     "icu",
+     "nicu",
+     "obstetric_ot",
+     "ot",
+     "trauma_centre",
+     "ventilators"
+    ],
+    "specialists": [
+     "obstetrics",
+     "trauma_surgery"
+    ],
+    "capacity": {
+     "icu_beds": 14,
+     "ventilators": 7,
+     "er_bays": 5,
+     "cath_labs": 0,
+     "ct_scanners": 1,
+     "ots": 3
+    },
+    "base_service_min": {
+     "er_handover": 10,
+     "cath_case": 46
+    },
+    "simulated": true,
+    "simulated_fields": [
+     "display_name",
+     "tier",
+     "capabilities",
+     "specialists",
+     "capacity",
+     "base_service_min",
+     "er_bay_geofence"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.839498,
+     19.083444
+    ]
+   },
+   "properties": {
+    "id": "H21",
+    "display_name": "Hospital 21 · Santacruz",
+    "area": "Santacruz",
+    "osm_ref": "way/1447315313",
+    "location_source": "OpenStreetMap (real location)",
+    "er_bay_geofence": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        72.839165,
+        19.08313
+       ],
+       [
+        72.83983,
+        19.08313
+       ],
+       [
+        72.83983,
+        19.083759
+       ],
+       [
+        72.839165,
+        19.083759
+       ],
+       [
+        72.839165,
+        19.08313
+       ]
+      ]
+     ]
+    },
+    "tier": "secondary",
+    "capabilities": [
+     "blood_bank",
+     "ct",
+     "icu",
+     "nicu",
+     "obstetric_ot",
+     "ot",
+     "ventilators"
+    ],
+    "specialists": [
+     "obstetrics"
+    ],
+    "capacity": {
+     "icu_beds": 14,
+     "ventilators": 6,
+     "er_bays": 4,
+     "cath_labs": 0,
+     "ct_scanners": 1,
+     "ots": 2
+    },
+    "base_service_min": {
+     "er_handover": 8,
+     "cath_case": 48
+    },
+    "simulated": true,
+    "simulated_fields": [
+     "display_name",
+     "tier",
+     "capabilities",
+     "specialists",
+     "capacity",
+     "base_service_min",
+     "er_bay_geofence"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.839921,
+     19.159716
+    ]
+   },
+   "properties": {
+    "id": "H22",
+    "display_name": "Hospital 22 · Goregaon",
+    "area": "Goregaon",
+    "osm_ref": "node/1174929416",
+    "location_source": "OpenStreetMap (real location)",
+    "er_bay_geofence": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        72.839588,
+        19.159401
+       ],
+       [
+        72.840254,
+        19.159401
+       ],
+       [
+        72.840254,
+        19.16003
+       ],
+       [
+        72.839588,
+        19.16003
+       ],
+       [
+        72.839588,
+        19.159401
+       ]
+      ]
+     ]
+    },
+    "tier": "secondary",
+    "capabilities": [
+     "blood_bank",
+     "ct",
+     "icu",
+     "nicu",
+     "obstetric_ot",
+     "ot",
+     "stroke_unit",
+     "ventilators"
+    ],
+    "specialists": [
+     "neurology",
+     "obstetrics"
+    ],
+    "capacity": {
+     "icu_beds": 13,
+     "ventilators": 4,
+     "er_bays": 3,
+     "cath_labs": 0,
+     "ct_scanners": 1,
+     "ots": 2
+    },
+    "base_service_min": {
+     "er_handover": 9,
+     "cath_case": 46
+    },
+    "simulated": true,
+    "simulated_fields": [
+     "display_name",
+     "tier",
+     "capabilities",
+     "specialists",
+     "capacity",
+     "base_service_min",
+     "er_bay_geofence"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.874927,
+     19.047085
+    ]
+   },
+   "properties": {
+    "id": "H23",
+    "display_name": "Hospital 23 · Sion",
+    "area": "Sion",
+    "osm_ref": "way/1052052198",
+    "location_source": "OpenStreetMap (real location)",
+    "er_bay_geofence": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        72.874594,
+        19.046771
+       ],
+       [
+        72.87526,
+        19.046771
+       ],
+       [
+        72.87526,
+        19.0474
+       ],
+       [
+        72.874594,
+        19.0474
+       ],
+       [
+        72.874594,
+        19.046771
+       ]
+      ]
+     ]
+    },
+    "tier": "tertiary",
+    "capabilities": [
+     "blood_bank",
+     "cath_lab_24x7",
+     "ct",
+     "icu",
+     "nicu",
+     "obstetric_ot",
+     "ot",
+     "stroke_unit",
+     "trauma_centre",
+     "ventilators"
+    ],
+    "specialists": [
+     "interventional_cardiology",
+     "neurology",
+     "obstetrics",
+     "trauma_surgery"
+    ],
+    "capacity": {
+     "icu_beds": 18,
+     "ventilators": 14,
+     "er_bays": 5,
+     "cath_labs": 2,
+     "ct_scanners": 1,
+     "ots": 3
+    },
+    "base_service_min": {
+     "er_handover": 5,
+     "cath_case": 47
+    },
+    "simulated": true,
+    "simulated_fields": [
+     "display_name",
+     "tier",
+     "capabilities",
+     "specialists",
+     "capacity",
+     "base_service_min",
+     "er_bay_geofence"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.883476,
+     19.27338
+    ]
+   },
+   "properties": {
+    "id": "H24",
+    "display_name": "Hospital 24 · Mira Road",
+    "area": "Mira Road",
+    "osm_ref": "node/342119964",
+    "location_source": "OpenStreetMap (real location)",
+    "er_bay_geofence": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        72.883143,
+        19.273065
+       ],
+       [
+        72.883809,
+        19.273065
+       ],
+       [
+        72.883809,
+        19.273694
+       ],
+       [
+        72.883143,
+        19.273694
+       ],
+       [
+        72.883143,
+        19.273065
+       ]
+      ]
+     ]
+    },
+    "tier": "basic",
+    "capabilities": [
+     "icu",
+     "ot",
+     "ventilators"
+    ],
+    "specialists": [],
+    "capacity": {
+     "icu_beds": 6,
+     "ventilators": 2,
+     "er_bays": 2,
+     "cath_labs": 0,
+     "ct_scanners": 0,
+     "ots": 3
+    },
+    "base_service_min": {
+     "er_handover": 7,
+     "cath_case": 75
+    },
+    "simulated": true,
+    "simulated_fields": [
+     "display_name",
+     "tier",
+     "capabilities",
+     "specialists",
+     "capacity",
+     "base_service_min",
+     "er_bay_geofence"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.843996,
+     19.031417
+    ]
+   },
+   "properties": {
+    "id": "H25",
+    "display_name": "Hospital 25 · Mahim",
+    "area": "Mahim",
+    "osm_ref": "way/357360289",
+    "location_source": "OpenStreetMap (real location)",
+    "er_bay_geofence": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        72.843664,
+        19.031103
+       ],
+       [
+        72.844329,
+        19.031103
+       ],
+       [
+        72.844329,
+        19.031732
+       ],
+       [
+        72.843664,
+        19.031732
+       ],
+       [
+        72.843664,
+        19.031103
+       ]
+      ]
+     ]
+    },
+    "tier": "tertiary",
+    "capabilities": [
+     "blood_bank",
+     "cath_lab_24x7",
+     "ct",
+     "icu",
+     "nicu",
+     "obstetric_ot",
+     "ot",
+     "stroke_unit",
+     "trauma_centre",
+     "ventilators"
+    ],
+    "specialists": [
+     "interventional_cardiology",
+     "neurology",
+     "obstetrics",
+     "trauma_surgery"
+    ],
+    "capacity": {
+     "icu_beds": 25,
+     "ventilators": 13,
+     "er_bays": 5,
+     "cath_labs": 1,
+     "ct_scanners": 1,
+     "ots": 2
+    },
+    "base_service_min": {
+     "er_handover": 8,
+     "cath_case": 60
+    },
+    "simulated": true,
+    "simulated_fields": [
+     "display_name",
+     "tier",
+     "capabilities",
+     "specialists",
+     "capacity",
+     "base_service_min",
+     "er_bay_geofence"
+    ]
+   }
+  }
+ ]
+}

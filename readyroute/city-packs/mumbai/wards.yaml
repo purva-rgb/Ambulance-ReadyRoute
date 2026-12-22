@@ -1,0 +1,35 @@
+# Synthetic emergency demand (SIMULATED). Weight = relative share of calls; points are approx.
+# ward centroids (BMC ward letters); jitter_m spreads incidents around the centroid.
+jitter_m: 1200
+condition_mix:   # share of time-critical calls by condition
+  STEMI: 0.26
+  Stroke: 0.20
+  MajorTrauma: 0.22
+  Obstetric: 0.12
+  RespiratoryFailure: 0.12
+  Other: 0.08
+hourly_profile:   # relative call volume by hour 0..23
+  [0.5, 0.4, 0.35, 0.3, 0.3, 0.4, 0.6, 0.8, 1.0, 1.1, 1.1, 1.1, 1.1, 1.0, 1.0, 1.0, 1.1, 1.2, 1.35, 1.4, 1.3, 1.1, 0.9, 0.7]
+wards:
+  - {id: A,    name: "Colaba–Fort",       at: [18.925, 72.830], weight: 0.6}
+  - {id: C,    name: "Marine Lines",      at: [18.950, 72.826], weight: 0.6}
+  - {id: E,    name: "Byculla",           at: [18.977, 72.835], weight: 0.9}
+  - {id: FS,   name: "Parel",             at: [19.000, 72.842], weight: 0.9}
+  - {id: FN,   name: "Sion–Matunga",      at: [19.030, 72.858], weight: 1.0}
+  - {id: GS,   name: "Worli",             at: [19.010, 72.820], weight: 0.8}
+  - {id: GN,   name: "Dadar",             at: [19.025, 72.842], weight: 1.0}
+  - {id: HE,   name: "Santacruz East",    at: [19.075, 72.855], weight: 1.0}
+  - {id: HW,   name: "Bandra West",       at: [19.060, 72.835], weight: 0.8}
+  - {id: KE,   name: "Andheri East",      at: [19.115, 72.870], weight: 1.3}
+  - {id: KW,   name: "Andheri West",      at: [19.130, 72.835], weight: 1.2}
+  - {id: L,    name: "Kurla",             at: [19.070, 72.885], weight: 1.3}
+  - {id: ME,   name: "Mankhurd–Govandi",  at: [19.050, 72.930], weight: 1.0}
+  - {id: MW,   name: "Chembur",           at: [19.055, 72.900], weight: 0.9}
+  - {id: N,    name: "Ghatkopar",         at: [19.085, 72.910], weight: 1.3}
+  - {id: S,    name: "Bhandup–Powai",     at: [19.135, 72.925], weight: 1.2}
+  - {id: T,    name: "Mulund",            at: [19.172, 72.952], weight: 0.9}
+  - {id: PS,   name: "Goregaon",          at: [19.160, 72.850], weight: 1.0}
+  - {id: PN,   name: "Malad",             at: [19.185, 72.845], weight: 1.2}
+  - {id: RS,   name: "Kandivali",         at: [19.205, 72.855], weight: 1.0}
+  - {id: RC,   name: "Borivali",          at: [19.230, 72.857], weight: 1.0}
+  - {id: RN,   name: "Dahisar",           at: [19.250, 72.862], weight: 0.7}

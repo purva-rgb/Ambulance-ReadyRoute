@@ -1,0 +1,57 @@
+# Condition -> required hospital resources (§7.3). Clinician-reviewed DATA, not code.
+# requires_static:     static capabilities the hospital must have (hospitals.geojson)
+# requires_specialist: specialist that must be on call (live feed; falls back to static roster)
+# gating_resource:     live resource whose readiness drives T_ready (Ready-Check asks about it)
+# capacity_resource:   resource consumed by an assigned patient in city-wide assignment
+# priority / weight:   P1 time-critical / P2 urgent / P3 stable; weight multiplies T_eff in assignment
+version: 2026.07-sim
+reviewed_by: "SIMULATED clinical reviewer (prototype)"
+priorities:
+  P1: {weight: 3.0, green_corridor: true}
+  P2: {weight: 2.0, green_corridor: false}
+  P3: {weight: 1.0, green_corridor: false}
+
+conditions:
+  STEMI:
+    label: "Heart attack (STEMI)"
+    priority: P1
+    requires_static: [cath_lab_24x7]
+    requires_specialist: [interventional_cardiology]
+    gating_resource: cath_lab
+    capacity_resource: cath_lab
+  Stroke:
+    label: "Stroke"
+    priority: P1
+    requires_static: [ct, stroke_unit]
+    requires_specialist: [neurology]
+    gating_resource: ct
+    capacity_resource: ct
+  MajorTrauma:
+    label: "Major trauma"
+    priority: P1
+    requires_static: [trauma_centre, blood_bank, ot, icu]
+    requires_specialist: [trauma_surgery]
+    requires_live: [blood_available, icu_bed]
+    gating_resource: ot
+    capacity_resource: ot
+  Obstetric:
+    label: "Obstetric emergency"
+    priority: P1
+    requires_static: [obstetric_ot, blood_bank, nicu]
+    requires_specialist: [obstetrics]
+    requires_live: [blood_available]
+    gating_resource: ot
+    capacity_resource: ot
+  RespiratoryFailure:
+    label: "Respiratory failure"
+    priority: P2
+    requires_static: [ventilators, icu]
+    requires_live: [ventilator, icu_bed]
+    gating_resource: icu_bed
+    capacity_resource: icu_bed
+  Other:
+    label: "Other / unspecified"
+    priority: P3
+    requires_static: []
+    gating_resource: er_bay
+    capacity_resource: null
