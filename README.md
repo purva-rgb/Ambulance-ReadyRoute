@@ -44,6 +44,8 @@ docker compose up --build
 
 Open http://localhost:8080 and create the first dispatch account. To try the simulated city, choose **Road conditions → Open demo**.
 
+Before putting it online, set your own `VAULT_KEY` (see `.env.example`) and use HTTPS.
+
 Run the tests:
 
 ```
@@ -60,12 +62,18 @@ In 500 simulated emergencies, 9 in 10 patients were treated within **48 minutes*
 
 ## Limits
 
-**This is a prototype and is not ready for real patients.**
+This is a prototype, not ready for real patients: hospital details are sample data, and driving times come from a road model, not live traffic.
 
-- Hospital names, departments and bed counts are sample data.
-- Driving times come from a road model, not live traffic.
-- SMS, the 108 service and the traffic police are not connected.
-- Before using it beyond your own computer, set your own `VAULT_KEY` (see `.env.example`) and put the site behind HTTPS.
+## Future scope
+
+- **Live traffic:** use real traffic data for driving times.
+- **Real hospital data:** get bed, cath lab and ICU status directly from hospital systems.
+- **108 integration:** receive emergencies and ambulance locations from the 108 service.
+- **SMS alerts:** send families their tracking link automatically.
+- **Green corridors:** ask the traffic police to clear the route for critical patients.
+- **Voice reports:** let crews speak in Hindi, Marathi or English instead of typing.
+- **Better predictions:** learn from past cases when each hospital is likely to be ready.
+- **More cities:** add new cities with their own maps and hospitals.
 
 ## More
 
